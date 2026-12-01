@@ -1,6 +1,6 @@
 # Nuvio Badges
 
-Nuvio ke liye badges: **✓ UHD + HINDI**, **✓ FHD + HINDI**, **FHD**, **HINDI**, **THEATER REC.**, **DOWNLOAD ONLY** aur **DEAD TORRENT**.
+Nuvio ke liye badges: **2160p**, **1080p**, **720p**, **HINDI**, **MULTI LANG.**, **DOWNLOAD ONLY**, **THEATER REC.** aur **DEAD TORRENT**.
 
 Nuvio mein ye URL add karein:
 
