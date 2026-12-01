@@ -1,0 +1,76 @@
+{
+  "filters": [
+    {
+      "id": "res-2160p",
+      "groupId": "resolution",
+      "name": "2160p",
+      "pattern": "(?is)^(?!.*(?<![a-z0-9])((hd|hq)[ .-]?cam([ .-]?rip)?|cam[ .-]?rip|cam|hd[ .-]?ts|tele[ .-]?sync|hd[ .-]?tc|tele[ .-]?cine|pre[ .-]?dvd|pdvd|dvd[ .-]?scr)(?![a-z0-9]))(?:(?=.*(?<![a-z0-9])(2160p?|4k)(?![a-z0-9])(?![ ]?[mg]b))|(?!.*(?<![a-z0-9])(1080p?|720p|576p|480p|fhd|full[ .-]?hd)(?![a-z0-9])(?![ ]?[mg]b))(?=.*(?<![a-z0-9])uhd(?![a-z0-9])))",
+      "imageURL": "https://raw.githubusercontent.com/Shreyansh-1255/Nuvio-badge/main/2160p.svg",
+      "tagColor": "#FF0877F9",
+      "borderColor": "#FFFFD600"
+    },
+    {
+      "id": "res-1080p",
+      "groupId": "resolution",
+      "name": "1080p",
+      "pattern": "(?is)^(?!.*(?<![a-z0-9])((hd|hq)[ .-]?cam([ .-]?rip)?|cam[ .-]?rip|cam|hd[ .-]?ts|tele[ .-]?sync|hd[ .-]?tc|tele[ .-]?cine|pre[ .-]?dvd|pdvd|dvd[ .-]?scr)(?![a-z0-9]))(?=.*(?<![a-z0-9])(1080p?|fhd|full[ .-]?hd)(?![a-z0-9])(?![ ]?[mg]b))",
+      "imageURL": "https://raw.githubusercontent.com/Shreyansh-1255/Nuvio-badge/main/1080p.svg",
+      "tagColor": "#FF0877F9",
+      "borderColor": "#FFFFD600"
+    },
+    {
+      "id": "res-720p",
+      "groupId": "resolution",
+      "name": "720p",
+      "pattern": "(?is)^(?!.*(?<![a-z0-9])((hd|hq)[ .-]?cam([ .-]?rip)?|cam[ .-]?rip|cam|hd[ .-]?ts|tele[ .-]?sync|hd[ .-]?tc|tele[ .-]?cine|pre[ .-]?dvd|pdvd|dvd[ .-]?scr)(?![a-z0-9]))(?=.*(?<![a-z0-9])720p(?![a-z0-9]))",
+      "imageURL": "https://raw.githubusercontent.com/Shreyansh-1255/Nuvio-badge/main/720p.svg",
+      "tagColor": "#FF0877F9",
+      "borderColor": "#FFFFD600"
+    },
+    {
+      "id": "lang-hindi",
+      "groupId": "language",
+      "name": "HINDI",
+      "pattern": "(?is)(?<![a-z0-9])(hindi|hin)(?![a-z0-9])",
+      "imageURL": "https://raw.githubusercontent.com/Shreyansh-1255/Nuvio-badge/main/hindi.svg",
+      "tagColor": "#FF0877F9",
+      "borderColor": "#FFFFD600"
+    },
+    {
+      "id": "lang-multi",
+      "groupId": "language",
+      "name": "MULTI LANG.",
+      "pattern": "(?is)(?<![a-z0-9])(?:multi|multi[ .-]?(?:audio|lang(?:uage)?s?)|dual[ .-]?audio)(?![a-z0-9])|(?<![a-z0-9])(hindi|english|tamil|telugu|malayalam|kannada|bengali|punjabi|marathi|gujarati|urdu|korean|japanese|chinese|spanish|french|german|russian|arabic|turkish|thai)(?![a-z0-9]).*(?<![a-z0-9])(?!\\1(?![a-z0-9]))(?:hindi|english|tamil|telugu|malayalam|kannada|bengali|punjabi|marathi|gujarati|urdu|korean|japanese|chinese|spanish|french|german|russian|arabic|turkish|thai)(?![a-z0-9])",
+      "imageURL": "https://raw.githubusercontent.com/Shreyansh-1255/Nuvio-badge/main/multi-lang.svg",
+      "tagColor": "#FF0877F9",
+      "borderColor": "#FFFFD600"
+    },
+    {
+      "id": "download-only",
+      "groupId": "warning",
+      "name": "DOWNLOAD ONLY",
+      "pattern": "(?is)(?<![a-z0-9])download[ ._-]*only(?![a-z0-9])",
+      "imageURL": "https://raw.githubusercontent.com/Shreyansh-1255/Nuvio-badge/main/download-only.svg",
+      "tagColor": "#FF0877F9",
+      "borderColor": "#FFFF1744"
+    },
+    {
+      "id": "theater-rec",
+      "groupId": "source",
+      "name": "THEATER REC.",
+      "pattern": "(?is)(?<![a-z0-9])((hd|hq)[ .-]?cam([ .-]?rip)?|cam[ .-]?rip|cam|hd[ .-]?ts|tele[ .-]?sync|hd[ .-]?tc|tele[ .-]?cine|pre[ .-]?dvd|pdvd|dvd[ .-]?scr)(?![a-z0-9])",
+      "imageURL": "https://raw.githubusercontent.com/Shreyansh-1255/Nuvio-badge/main/theater-rec.svg",
+      "tagColor": "#FF0877F9",
+      "borderColor": "#FFFF1744"
+    },
+    {
+      "id": "dead-torrent",
+      "groupId": "warning",
+      "name": "DEAD TORRENT",
+      "pattern": "(?is)(dead[ ._-]*torrent|(?:👤|seeders?|seeds?)[ :=]*0(?![0-9.,]))",
+      "imageURL": "https://raw.githubusercontent.com/Shreyansh-1255/Nuvio-badge/main/dead-torrent.svg",
+      "tagColor": "#FF0877F9",
+      "borderColor": "#FFFF1744"
+    }
+  ]
+}
