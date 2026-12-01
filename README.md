@@ -1,6 +1,6 @@
 # Nuvio Badges
 
-Nuvio ke liye badges: **✓ UHD + HINDI** (4K + Hindi), **✓ FHD + HINDI** (1080p + Hindi), **HINDI** (Hindi, kam quality) aur **THEATER REC.** (CAM/HDTS/HDTC jaise theater recordings).
+Nuvio ke liye badges: **✓ UHD + HINDI**, **✓ FHD + HINDI**, **FHD**, **HINDI**, **THEATER REC.**, **DOWNLOAD ONLY** aur **DEAD TORRENT**.
 
 Nuvio mein ye URL add karein:
 
